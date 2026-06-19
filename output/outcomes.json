@@ -1,0 +1,121 @@
+[
+  {
+    "sage_id": "51c86a19-1ecb-428c-a382-4f69b0a40acb",
+    "programme_id": "0d64a4a2-2e48-4709-bfff-e3a3b3806d93",
+    "metric_id": "PD5730",
+    "metric_label": "Nighttime Light Intensity",
+    "value": 42.8,
+    "unit": "intensity_units",
+    "measurement_date": "2026-05-25T12:00:00Z",
+    "confidence": 1.0,
+    "geography": {
+      "region_name": "Dili",
+      "country_name": "Timor-Leste",
+      "country_iso3": "TLS",
+      "lat": -8.5586,
+      "lon": 125.5736
+    }
+  },
+  {
+    "sage_id": "9f78e24c-2687-4a27-ad78-315d9393df4d",
+    "programme_id": "0d64a4a2-2e48-4709-bfff-e3a3b3806d93",
+    "metric_id": "PD5730",
+    "metric_label": "Nighttime Light Intensity",
+    "value": 39.1,
+    "unit": "intensity_units",
+    "measurement_date": "2026-05-10T12:00:00Z",
+    "confidence": 1.0,
+    "geography": {
+      "region_name": "Dili",
+      "country_name": "Timor-Leste",
+      "country_iso3": "TLS",
+      "lat": -8.55,
+      "lon": 125.58
+    }
+  },
+  {
+    "sage_id": "98d6c6b4-9b0f-427f-8d25-1b28e7c10e6f",
+    "programme_id": "0d64a4a2-2e48-4709-bfff-e3a3b3806d93",
+    "metric_id": "PD5730",
+    "metric_label": "Nighttime Light Intensity",
+    "value": 45.3,
+    "unit": "intensity_units",
+    "measurement_date": null,
+    "confidence": 0.2,
+    "geography": {
+      "region_name": "Dili",
+      "country_name": "Timor-Leste",
+      "country_iso3": "TLS",
+      "lat": -8.56,
+      "lon": 125.57
+    }
+  },
+  {
+    "sage_id": "89fe742d-c1fd-4229-8bdd-4f2517e6143a",
+    "programme_id": "0d64a4a2-2e48-4709-bfff-e3a3b3806d93",
+    "metric_id": "PD5730",
+    "metric_label": "Nighttime Light Intensity",
+    "value": 41.0,
+    "unit": "intensity_units",
+    "measurement_date": null,
+    "confidence": 0.2,
+    "geography": {
+      "region_name": "Dili",
+      "country_name": "Timor-Leste",
+      "country_iso3": "TLS",
+      "lat": -8.57,
+      "lon": 125.59
+    }
+  },
+  {
+    "sage_id": "7147e4e6-1b32-4f6d-99ed-a66ef3c94e48",
+    "programme_id": "0d64a4a2-2e48-4709-bfff-e3a3b3806d93",
+    "metric_id": "PD5730",
+    "metric_label": "Nighttime Light Intensity",
+    "value": 88.2,
+    "unit": "intensity_units",
+    "measurement_date": "2026-05-18T23:00:00Z",
+    "confidence": 1.0,
+    "geography": {
+      "region_name": "Westminster",
+      "country_name": "United Kingdom",
+      "country_iso3": "GBR",
+      "lat": 51.5074,
+      "lon": -0.1278
+    }
+  },
+  {
+    "sage_id": "d85c60b0-063c-49dd-9990-19c9ae59572c",
+    "programme_id": "0d64a4a2-2e48-4709-bfff-e3a3b3806d93",
+    "metric_id": "PD5730",
+    "metric_label": "Nighttime Light Intensity",
+    "value": 15.0,
+    "unit": "intensity_units",
+    "measurement_date": "2026-05-02T01:00:00Z",
+    "confidence": 0.85,
+    "geography": {
+      "region_name": "Somewhere",
+      "country_name": "Atlantis",
+      "country_iso3": null,
+      "lat": 12.34,
+      "lon": 56.78
+    }
+  },
+  {
+    "sage_id": "217d66cc-bf36-4a54-877c-f98d5ffae80f",
+    "programme_id": "0d64a4a2-2e48-4709-bfff-e3a3b3806d93",
+    "metric_id": "PD5730",
+    "metric_label": "Nighttime Light Intensity",
+    "value": 30.0,
+    "unit": "intensity_units",
+    "measurement_date": "2026-05-12T05:00:00Z",
+    "confidence": 0.75,
+    "geography": {
+      "region_name": "Dili",
+      "country_name": "Timor-Leste",
+      "country_iso3": "TLS",
+      "lat": null,
+      "lon": null
+    }
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "source": "VIIRS_DMSP_WB",
+    "observation": {
+      "lat": -8.5586,
+      "lon": 125.5736,
+      "intensity": 42.8,
+      "recorded_at": "2026-05-25T12:00:00Z"
+    },
+    "metadata": {
+      "region_name": "Dili",
+      "country_name": "Timor-Leste"
+    }
+  },
+  {
+    "source": "VIIRS_DMSP_WB",
+    "observation": {
+      "lat": -8.55,
+      "lon": 125.58,
+      "intensity": 39.1,
+      "recorded_at": "2026-05-10T12:00:00Z"
+    },
+    "metadata": {
+      "region_name": "Dili",
+      "country_name": "Timor-Leste"
+    }
+  },
+  {
+    "source": "VIIRS_DMSP_WB",
+    "observation": {
+      "lat": -8.56,
+      "lon": 125.57,
+      "intensity": 45.3,
+      "recorded_at": "not-a-valid-timestamp"
+    },
+    "metadata": {
+      "region_name": "Dili",
+      "country_name": "Timor-Leste"
+    }
+  },
+  {
+    "source": "VIIRS_DMSP_WB",
+    "observation": {
+      "lat": -8.57,
+      "lon": 125.59,
+      "intensity": 41.0
+    },
+    "metadata": {
+      "region_name": "Dili",
+      "country_name": "Timor-Leste"
+    }
+  },
+  {
+    "source": "VIIRS_DMSP_WB",
+    "observation": {
+      "lat": 51.5074,
+      "lon": -0.1278,
+      "intensity": 88.2,
+      "recorded_at": "2026-05-18T23:00:00Z"
+    },
+    "metadata": {
+      "region_name": "Westminster",
+      "country_name": "United Kingdom"
+    }
+  },
+  {
+    "source": "VIIRS_DMSP_WB",
+    "observation": {
+      "lat": 12.34,
+      "lon": 56.78,
+      "intensity": 15.0,
+      "recorded_at": "2026-05-02T01:00:00Z"
+    },
+    "metadata": {
+      "region_name": "Somewhere",
+      "country_name": "Atlantis"
+    }
+  },
+  {
+    "source": "VIIRS_DMSP_WB",
+    "observation": {
+      "lat": 999,
+      "lon": 125.6,
+      "intensity": 30.0,
+      "recorded_at": "2026-05-12T05:00:00Z"
+    },
+    "metadata": {
+      "region_name": "Dili",
+      "country_name": "Timor-Leste"
+    }
+  }
+]

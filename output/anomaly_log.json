@@ -1,0 +1,37 @@
+[
+  {
+    "sage_id": "98d6c6b4-9b0f-427f-8d25-1b28e7c10e6f",
+    "field": "observation.recorded_at",
+    "issue": "invalid_timestamp (unparseable: 'not-a-valid-timestamp')",
+    "raw_value": "not-a-valid-timestamp",
+    "action_taken": "confidence forced to 0.2; measurement_date set to null",
+    "severity": "critical"
+  },
+  {
+    "sage_id": "89fe742d-c1fd-4229-8bdd-4f2517e6143a",
+    "field": "observation.recorded_at",
+    "issue": "invalid_timestamp (missing)",
+    "raw_value": null,
+    "action_taken": "confidence forced to 0.2; measurement_date set to null",
+    "severity": "critical"
+  },
+  {
+    "sage_id": "d85c60b0-063c-49dd-9990-19c9ae59572c",
+    "field": "metadata.country_name",
+    "issue": "unresolvable_country_name",
+    "raw_value": "Atlantis",
+    "action_taken": "country_iso3 set to null; confidence deduction applied",
+    "severity": "minor"
+  },
+  {
+    "sage_id": "217d66cc-bf36-4a54-877c-f98d5ffae80f",
+    "field": "observation.lat/lon",
+    "issue": "missing_or_out_of_range_coordinates",
+    "raw_value": {
+      "lat": 999,
+      "lon": 125.6
+    },
+    "action_taken": "confidence deduction applied; coordinates passed through as-is",
+    "severity": "minor"
+  }
+]
